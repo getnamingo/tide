@@ -7,12 +7,6 @@ html {
     margin-right: 0 !important;
   }
 }
-:root {
-    --tblr-font-sans-serif: 'Inter Var', -apple-system, BlinkMacSystemFont, San Francisco, Segoe UI, Roboto, Helvetica Neue, sans-serif;
-}
-body {
-    font-feature-settings: "cv03", "cv04", "cv11";
-}
 .small-dropdown .dropdown-item {
     padding: 0.25rem 1.5rem;
 }

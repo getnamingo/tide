@@ -34,7 +34,6 @@
     <link href="{% if guest.system_locale in ['ar_EG', 'ar_SA', 'he_IL'] %}{{ 'css/tabler-themes.rtl.min.css' | asset_url }}{% else %}{{ 'css/tabler-themes.min.css' | asset_url }}{% endif %}" rel="stylesheet"/>
     <link href="{% if guest.system_locale in ['ar_EG', 'ar_SA', 'he_IL'] %}{{ 'css/tabler-vendors.rtl.min.css' | asset_url }}{% else %}{{ 'css/tabler-vendors.min.css' | asset_url }}{% endif %}" rel="stylesheet"/>
     <link href="{{ 'css/tide.css' | asset_url }}" rel="stylesheet"/>
-    <link href="{{ 'css/inter.css' | asset_url }}" rel="stylesheet"/>
     {% include 'custom/head.extra.twig' ignore missing %}
 
     <link rel="shortcut icon" href="{{ guest.system_company.favicon_url }}">
@@ -261,7 +260,7 @@
             {% if client %}
             <div class="nav-item dropdown">
               <a href="#" class="nav-link d-flex lh-1 p-0" data-bs-toggle="dropdown" aria-label="Open user menu">
-                <span class="avatar bg-green-lt">{{ profile.first_name|slice(0, 2)|upper }}</span>
+                <span class="avatar avatar-square bg-green-lt">{{ profile.first_name|slice(0, 2)|upper }}</span>
               </a>
               <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
                 <div class="dropdown-item-text lh-sm">

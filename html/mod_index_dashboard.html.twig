@@ -76,7 +76,7 @@
                         <div class="text-muted small mb-1">
                           {{ 'Balance'|trans }}
                         </div>
-                        <div class="fw-bold">
+                        <div class="fw-semibold">
                           {{ profile.balance|format_currency((profile|default({})).currency|default(default_currency)) }}
                         </div>
                       </div>
@@ -96,7 +96,7 @@
                     <div class="card-body">
                       <div class="row align-items-center">
                         <div class="col-auto">
-                          <span class="bg-green text-white avatar avatar-md">
+                          <span class="bg-green text-white avatar avatar-square">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 4l-8 4l8 4l8 -4l-8 -4" /><path d="M4 12l8 4l8 -4" /><path d="M4 16l8 4l8 -4" /></svg>
                           </span>
                         </div>
@@ -119,7 +119,7 @@
                     <div class="card-body">
                       <div class="row align-items-center">
                         <div class="col-auto">
-                          <span class="bg-indigo text-white avatar avatar-md">
+                          <span class="bg-indigo text-white avatar avatar-square">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2" /></svg>
                           </span>
                         </div>
@@ -142,7 +142,7 @@
                     <div class="card-body">
                       <div class="row align-items-center">
                         <div class="col-auto">
-                          <span class="bg-red text-white avatar avatar-md">
+                          <span class="bg-red text-white avatar avatar-square">
                             <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"></path><path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"></path><path d="M15 15l3.35 3.35"></path><path d="M9 15l-3.35 3.35"></path><path d="M5.65 5.65l3.35 3.35"></path><path d="M18.35 5.65l-3.35 3.35"></path></svg>
                           </span>
                         </div>
@@ -184,7 +184,7 @@
                             <a href="{{ 'order/service/manage'|url }}/{{ order.id }}" class="list-group-item py-3 list-group-item-action text-reset">
                               <div class="d-flex justify-content-between align-items-center">
                                 <div class="d-flex align-items-center gap-2 text-truncate">
-                                  <span class="fw-bold">
+                                  <span class="fw-medium">
                                     {{ order.title starts with 'Domain ' and (order.title ends with ' registration' or order.title ends with ' transfer') ? order.title|split(' ')[1] : order.title }}
                                   </span>
                                 </div>
@@ -232,7 +232,7 @@
                             <a href="{{ 'support/ticket'|url }}/{{ ticket.id }}" class="list-group-item py-3 list-group-item-action text-reset">
                               <div class="d-flex justify-content-between align-items-center">
                                 <div class="d-flex align-items-center gap-2 text-truncate">
-                                  <span class="fw-bold">
+                                  <span class="fw-medium">
                                     {{ ticket.subject|truncate(45) }}
                                   </span>
                                 </div>
@@ -328,7 +328,7 @@
                                   {% for item in chips %}
                                     {% set color = colors[loop.index0 % colors|length] %}
                                     <div class="btn btn-light" style="pointer-events:none;">
-                                      <span class="fw-bold" style="letter-spacing:-0.01em;">{{ item.tld }}</span>
+                                      <span class="fw-semibold" style="letter-spacing:-0.01em;">{{ item.tld }}</span>
                                       <span class="badge bg-{{ color }} text-{{ color }}-fg ms-2">
                                         {{ ((item.price_registration) * cart_currency.conversion_rate)|format_currency(cart_currency.code) }}
                                       </span>
